@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery Gunung</title>
+<style>
+/* ===== GENERAL ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('foto/awann.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #333;
+}
+
+/* ===== TABLE WRAPPER ===== */
+.wrapper-table {
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+    background: rgba(255,255,255,0.3); /* transparan */
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.nav-btn {
+    padding: 10px 18px;
+    background: white;
+    border: 2px solid #0077ff;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #0077ff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.nav-btn:hover {
+    background: #0077ff;
+    color: white;
+}
+.active {
+    background: #0077ff;
+    color: white;
+}
+
+/* ===== TITLE ===== */
+.judul-galeri {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* ===== GALLERY ===== */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 18px;
+    padding: 20px;
+}
+
+.card {
+    background: #fff;
+    border: 2px solid #0077ff;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+}
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.card h3 {
+    margin-top: 10px;
+    color: #0077ff;
+}
+.card p {
+    font-size: 14px;
+    color: #333;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align:center;
+    padding:20px;
+    color:#fff;
+    margin-top:20px;
+    background: rgba(0,0,0,0.5);
+    border-radius: 10px;
+}
+</style>
+</head>
+<body>
+
+<table class="wrapper-table">
+<tr>
+<td>
+
+<nav class="navbar">
+    <a href="index.html" class="nav-btn active">Home</a>
+    <a href="info.html" class="nav-btn"> Info</a>
+    <a href="daftar.html" class="nav-btn">Daftar Gunung</a>
+    <a href="gallery.html" class="nav-btn">Gallery</a>
+    <a href="contact.html" class="nav-btn">Contact</a>
+</nav>
+
+<h1 class="judul-galeri">Gallery Gunung di Pulau Jawa</h1>
+
+<div class="gallery-container">
+
+    <div class="card">
+        <img src="foto/semeru.jpg" alt="Gunung Semeru">
+        <h3>Gunung Semeru</h3>
+        <p>Gunung tertinggi di Pulau Jawa (3.676 mdpl), terkenal dengan Kawah Jonggring Saloko.</p>
+    </div>
+
+    <div class="card">
+        <img src="foto/merapi.jpg" alt="Gunung Merapi">
+        <h3>Gunung Merapi</h3>
+        <p>Gunung api paling aktif di Indonesia, berada di perbatasan Yogyakarta dan Jawa Tengah.</p>
+    </div>
+
+    <div class="card">
+        <img src="foto/merbabu.jpg" alt="Gunung Merbabu">
+        <h3>Gunung Merbabu</h3>
+        <p>Gunung dengan jalur pendakian favorit, punya padang savana yang luas dan indah.</p>
+    </div>
+
+    <div class="card">
+        <img src="foto/slamet.jpg" alt="Gunung Slamet">
+        <h3>Gunung Slamet</h3>
+        <p>Gunung tertinggi kedua di Pulau Jawa (3.428 mdpl), terletak di Jawa Tengah.</p>
+    </div>
+
+    <div class="card">
+        <img src="foto/pangrango.jpg" alt="Gunung Pangrango">
+        <h3>Gunung Pangrango</h3>
+        <p>Lokasinya sebelah Gunung Gede, terkenal dengan Lembah Mandalawangi yang begitu indah.</p>
+    </div>
+
+</div>
+
+</td>
+</tr>
+</table>
+
+<footer>&copy; [Anwar Fauzi-01SIFP014-251011701013]</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

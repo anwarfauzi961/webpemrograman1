@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daftar Gunung</title>
+
+<style>
+/* BACKGROUND */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('foto/awann.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.nav-btn {
+    padding: 10px 18px;
+    background: white;
+    border: 2px solid #0077ff;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #0077ff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: #0077ff;
+    color: white;
+}
+
+.active {
+    background: #0077ff;
+    color: white;
+}
+
+/* CONTAINER */
+.container {
+    width: 95%;
+    max-width: 1100px;
+    margin: 30px auto;
+    background: rgba(255,255,255,0.9);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+th, td {
+    border: 1px solid #777;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #444;
+    color: white;
+}
+
+img {
+    width: 100px;
+    border-radius: 6px;
+}
+
+/* RESPONSIVE MODE */
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tr {
+        margin-bottom: 15px;
+        border: 1px solid #aaa;
+        border-radius: 6px;
+        padding: 10px;
+        background: white;
+    }
+
+    td {
+        text-align: left;
+        position: relative;
+        padding-left: 50%;
+        white-space: normal;
+    }
+
+    td:before {
+        content: attr(data-label);
+        position: absolute;
+        left: 15px;
+        font-weight: bold;
+    }
+
+    img {
+        width: 100%;
+        max-height: 200px;
+        object-fit: cover;
+    }
+}
+
+/* FOOTER */
+footer {
+    text-align:center;
+    padding: 20px;
+    margin-top: 20px;
+    color: white;
+    font-weight: bold;
+    text-shadow: 0 0 3px black;
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="index.html" class="nav-btn">Home</a>
+    <a href="info.html" class="nav-btn">Info</a>
+    <a href="daftar.html" class="nav-btn active">Daftar Gunung</a>
+    <a href="gallery.html" class="nav-btn">Gallery</a>
+    <a href="contact.html" class="nav-btn">Contact</a>
+</nav>
+
+<div class="container">
+  <h2>Daftar Gunung di Pulau Jawa</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Nama Gunung</th>
+        <th>Lokasi</th>
+        <th>Ketinggian</th>
+        <th>Status Vulkanik</th>
+        <th>Foto</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td data-label="Nama">Semeru</td>
+        <td data-label="Lokasi">Jawa Timur</td>
+        <td data-label="Ketinggian">3.676 mdpl</td>
+        <td data-label="Status">Aktif</td>
+        <td data-label="Foto"><img src="foto/semeru.jpg"></td>
+      </tr>
+
+      <tr>
+        <td data-label="Nama">Merapi</td>
+        <td data-label="Lokasi">DIY & Jawa Tengah</td>
+        <td data-label="Ketinggian">2.930 mdpl</td>
+        <td data-label="Status">Aktif</td>
+        <td data-label="Foto"><img src="foto/merapi.jpg"></td>
+      </tr>
+
+      <tr>
+        <td data-label="Nama">Merbabu</td>
+        <td data-label="Lokasi">Jawa Tengah</td>
+        <td data-label="Ketinggian">3.145 mdpl</td>
+        <td data-label="Status">Tidak Aktif</td>
+        <td data-label="Foto"><img src="foto/merbabu.jpg"></td>
+      </tr>
+
+      <tr>
+        <td data-label="Nama">Slamet</td>
+        <td data-label="Lokasi">Jawa Tengah</td>
+        <td data-label="Ketinggian">3.428 mdpl</td>
+        <td data-label="Status">Aktif</td>
+        <td data-label="Foto"><img src="foto/slamet.jpg"></td>
+      </tr>
+
+      <tr>
+        <td data-label="Nama">Pangrango</td>
+        <td data-label="Lokasi">Jawa Barat</td>
+        <td data-label="Ketinggian">3.019 mdpl</td>
+        <td data-label="Status">Tidak Aktif</td>
+        <td data-label="Foto"><img src="foto/pangrango.jpg"></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<footer>&copy; 2026 - Anwar Fauzi - 01SIFP014 - 251011701013</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

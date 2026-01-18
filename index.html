@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gunung di Pulau Jawa</title>
+
+<style>
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('foto/awann.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap; /* biar turun ke bawah saat sempit */
+    justify-content: center;
+    gap: 6px;
+    margin: 15px 0;
+}
+
+.nav-btn {
+    padding: 8px 14px;
+    background: white;
+    border: 2px solid #0077ff;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #0077ff;
+    font-weight: bold;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.nav-btn:hover {
+    background:#0077ff;
+    color:white;
+}
+
+.active {
+    background:#0077ff;
+    color:white;
+}
+
+/* TABEL UTAMA */
+.container-table {
+    width: 95%;
+    max-width: 900px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.0);
+    text-align: center;
+}
+
+.container-table td {
+    padding: 12px 8px;
+}
+
+/* RESPONSIVE IMG */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+    color:#fff;
+    margin-top:20px;
+    text-shadow:0 0 3px black;
+}
+
+/* RESPONSIVE TEXT */
+p {
+    font-size:15px;
+    line-height:1.6;
+    text-align:justify;
+}
+
+/* MEDIA QUERY UNTUK HP */
+@media(max-width:600px) {
+    h1 { font-size: 22px; }
+    p { font-size: 14px; }
+    .nav-btn {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="index.html" class="nav-btn active">Home</a>
+    <a href="info.html" class="nav-btn">Info</a>
+    <a href="daftar.html" class="nav-btn">Daftar</a>
+    <a href="gallery.html" class="nav-btn">Gallery</a>
+    <a href="contact.html" class="nav-btn">Contact</a>
+</nav>
+
+
+<table class="container-table">
+
+    <tr>
+        <td>
+            <h1 style="margin-bottom:6px;">Gunung di Pulau Jawa</h1>
+            <p style="color:gray; text-align:center;">
+                Menjelajahi puncak-puncak tertinggi di tanah Jawa
+            </p>
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            <img src="foto/banner.jpg" alt="Banner Gunung Jawa">
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            <p>
+                Pulau Jawa adalah rumah bagi gunung-gunung indah yang penuh sejarah, budaya,
+                dan panorama alam yang memukau. Beberapa di antaranya merupakan gunung berapi aktif
+                yang termasuk paling terkenal di dunia.
+            </p>
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            <p>
+                Website ini berisi informasi seputar gunung-gunung yang berada di Pulau Jawa lengkap
+                dengan daftar gunung, informasi ketinggian, status vulkanik, galeri foto, serta
+                fakta-fakta menarik lainnya.
+            </p>
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            <a href="daftar.html" style="
+                display:inline-block;
+                background:#0077ff;
+                padding:10px 18px;
+                color:white;
+                border-radius:6px;
+                text-decoration:none;
+                font-weight:bold;
+                font-size:14px;">
+                Jelajahi Daftar Gunung
+            </a>
+        </td>
+    </tr>
+
+</table>
+
+<footer>&copy; 2026 - Anwar Fauzi - 01SIFP014 - 251011701013</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

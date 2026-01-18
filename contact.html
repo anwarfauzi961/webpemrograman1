@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Gunung di Pulau Jawa</title>
+
+<style>
+/* BACKGROUND & FONT */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('foto/awann.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap; /* biar turun di layar kecil */
+    justify-content: center;
+    gap: 6px;
+    margin: 20px 0;
+}
+
+.nav-btn {
+    padding: 8px 14px;
+    background: white;
+    border: 2px solid #0077ff;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #0077ff;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: #0077ff;
+    color: white;
+}
+
+.active {
+    background: #0077ff;
+    color: white;
+}
+
+/* CONTAINER FORM */
+.container {
+    width: 92%;
+    max-width: 700px;
+    margin: 20px auto;
+    background: rgba(255,255,255,0.9); /* transparan */
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* TITLE */
+h1 {
+    text-align: center;
+    color: #0077ff;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+/* BUTTON */
+button {
+    background: #0077ff;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #005bb5;
+}
+
+/* FOOTER */
+footer {
+    text-align:center;
+    padding:18px;
+    color:white;
+    font-size:14px;
+    margin-top:20px;
+    text-shadow: 0 0 4px black;
+}
+
+/* MEDIA QUERY HP */
+@media(max-width:600px) {
+    .nav-btn {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+    h1 {
+        font-size: 20px;
+    }
+    input, textarea {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="index.html" class="nav-btn">Home</a>
+    <a href="info.html" class="nav-btn">Info</a>
+    <a href="daftar.html" class="nav-btn">Daftar Gunung</a>
+    <a href="gallery.html" class="nav-btn">Gallery</a>
+    <a href="contact.html" class="nav-btn active">Contact</a>
+</nav>
+
+<div class="container">
+    <h1>Hubungi Kami</h1>
+    <p style="text-align:center; color:gray; margin-bottom:15px;">Silakan isi form berikut untuk menghubungi kami.</p>
+
+    <form id="contactForm">
+        <div>
+            <label for="name">Nama Lengkap</label>
+            <input type="text" id="name" name="name" placeholder="Masukkan nama lengkap" required>
+        </div>
+
+        <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Masukkan email" required>
+        </div>
+
+        <div>
+            <label for="phone">Nomor Telepon</label>
+            <input type="tel" id="phone" name="phone" placeholder="Masukkan nomor telepon" required>
+        </div>
+
+        <div>
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" placeholder="Tulis pesan Anda..." required></textarea>
+        </div>
+
+        <button type="submit">Kirim Pesan</button>
+    </form>
+</div>
+
+<footer>&copy; 2026 - Anwar Fauzi - 01SIFP014 - 251011701013</footer>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert('Terima kasih! Pesan Anda telah terkirim.');
+    this.reset();
+});
+</script>
+
+</body>
+</html>
